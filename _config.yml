@@ -1,0 +1,26 @@
+title: agamurian
+theme: null
+url: https://agamurian.com
+baseurl: ""
+permalink: /feed/:year/:month/:day/:title/
+strict_front_matter: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - AGENTS.md
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

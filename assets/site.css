@@ -1,0 +1,148 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding-top: 3.5rem;
+  background: #000;
+  color: #fff;
+  font: 1rem/1.6 "Lilex", monospace;
+}
+
+header {
+  font-weight: 600;
+  color: #ccc;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 3.5rem;
+}
+
+nav,
+main {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+main {
+  padding-block: 2rem;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: inherit;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+/* Markdown */
+main :is(h1, h2, h3, h4, h5, h6) {
+  margin-block: 1.5em 0.5em;
+  line-height: 1.25;
+}
+
+main :is(h1, h2, h3, h4, h5, h6):first-child {
+  margin-top: 0;
+}
+
+main :is(p, ul, ol, blockquote, table, pre) {
+  margin-block: 0 1rem;
+}
+
+main :is(ul, ol) {
+  padding-inline-start: 1.5em;
+}
+
+main li :is(ul, ol) {
+  margin-bottom: 0;
+}
+
+main blockquote {
+  margin-inline: 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid #555;
+  color: #ccc;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+}
+
+main hr {
+  margin-block: 1.5rem;
+  border: 0;
+  border-top: 1px solid #333;
+}
+
+main table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+main :is(th, td) {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #333;
+}
+
+main th {
+  text-align: start;
+}
+
+main :is(pre, code) {
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+main :not(pre) > code {
+  padding: 0.1em 0.3em;
+  background: #1c1b19;
+}
+
+main pre {
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  border: 1px solid #333;
+  background: #1c1b19;
+  color: #fce8c3;
+}
+
+/* Srcery palette adapted to Rouge. https://github.com/srcery-colors/srcery-palette */
+main .highlight code :is(.c, .c1, .cm, .cs) {
+  color: #917e6b;
+  font-style: italic;
+}
+
+main .highlight code :is(.k, .kc, .kd, .kn, .kp, .kr, .nt) {
+  color: #f75341;
+}
+
+main .highlight code :is(.s, .s1, .s2, .sb, .sc, .sd, .sh, .sr, .ss) {
+  color: #98bc37;
+}
+
+main .highlight code :is(.nf, .fm) {
+  color: #fbb829;
+}
+
+main .highlight code :is(.m, .mi, .mf, .mh, .mo, .il, .no) {
+  color: #ff5c8f;
+}
+
+main .highlight code :is(.kt, .nc, .nb, .na) {
+  color: #68a8e4;
+}
